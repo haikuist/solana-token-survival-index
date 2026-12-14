@@ -56,11 +56,11 @@ function renderHero(data) {
   } else {
     note.textContent = "Cohorts: " + (data.cohorts || []).map(c => c.cohort_start).join(", ") +
       " · Source: " + (data.source === "coingecko" ? "CoinGecko API" : data.source) +
-      " · Generated " + (data.generated_at || "").slice(0, 10) +
+      " · Refreshed " + (data.refreshed_at || data.generated_at || "").slice(0, 10) +
       ". Day-7 survival 95% CI: " + pct(s.overall.day7.ci95[0]) + "–" + pct(s.overall.day7.ci95[1]) + ".";
   }
   document.getElementById("foot-updated").textContent =
-    data.generated_at ? "Data generated " + data.generated_at.slice(0, 16).replace("T", " ") + " UTC" : "";
+    (data.refreshed_at || data.generated_at) ? "Data refreshed " + (data.refreshed_at || data.generated_at).slice(0, 16).replace("T", " ") + " UTC" : "";
 }
 
 function renderChart(data) {
