@@ -55,12 +55,12 @@
  ],
  "tokens": [
   {
-   "mint": "6MRidmYGRDdbA43jR2qe8QMzpr327SKTaaqfXAEoweWK",
-   "symbol": "CAT",
-   "first_pool": "G3UUqfFcB1PFXvpyNTvTnKHGYjGTMQ4wf4Mi3CwJx5TR",
+   "mint": "GU4vnYJdUH5vNTtuBFB2UXYBZ1BG3zMEm1VaAQpQpump",
+   "symbol": "CRITTERZ",
+   "first_pool": "9wvXtdLdusUH6UVBCMZJVJGkcics8JmDsCj4LXNU9kjq",
    "first_dex": "pump-fun",
    "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:18:15Z",
+   "created_at": "2026-12-21T13:52:36Z",
    "alive_day7": null,
    "alive_day30": null,
    "liquid_today": null,
@@ -68,12 +68,12 @@
    "volume_h24_usd": null
   },
   {
-   "mint": "794FuUJGaVngCL5tXCHzdTUnAQWa5tssAwVSpeJGpump",
-   "symbol": "Cat",
-   "first_pool": "HeRjH734zSEvEyuhbhwGc8TGgXHbHQd8wdXhiVsVhAAA",
+   "mint": "4Yo42enc9PXWMDARYxzGCP2MnA2odYeg1nxznqvApump",
+   "symbol": "GOOPER",
+   "first_pool": "6ZzWwRZJyGYrNwqDCKxGTa6L47Ef7y2CjL8DgvfnXG8L",
    "first_dex": "pump-fun",
    "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:18:14Z",
+   "created_at": "2026-12-21T13:52:34Z",
    "alive_day7": null,
    "alive_day30": null,
    "liquid_today": null,
@@ -81,12 +81,12 @@
    "volume_h24_usd": null
   },
   {
-   "mint": "A27z7DnXXDBdr8ZfvCyWHcKkfxBjhtNwkoeJNdiMpump",
-   "symbol": "STRNGR",
-   "first_pool": "EViMMDfUPpVFWjaBfDgMabmLuADsJhP38vzk4JKtzZSG",
+   "mint": "EWQVw7WHs82cieDW6PaHRP7rQ6b5bSfrid9hgu2Vpump",
+   "symbol": "RICK",
+   "first_pool": "HfyZ6pHDyPqmu61rh2JGS45oaERRwhChVr7J6p2HDzEn",
    "first_dex": "pump-fun",
    "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:18:12Z",
+   "created_at": "2026-12-21T13:52:29Z",
    "alive_day7": null,
    "alive_day30": null,
    "liquid_today": null,
@@ -94,12 +94,12 @@
    "volume_h24_usd": null
   },
   {
-   "mint": "2t4MsdDTyXB87jbjgv1JGcD1VjFuvwccLfXMsTpbpump",
-   "symbol": "ONEMIND",
-   "first_pool": "8oqwBz2irSTAZPv1wUJDBUyzFKvBdNJWH3QEdSCr3MHG",
+   "mint": "HpPa6pxf16ZZcrAw67MHHG13L7JkhS6MoCbY6DG3pump",
+   "symbol": "RODGER",
+   "first_pool": "G6mq6fSqsR6Z5SURxahgFnZC92doxXP8SkN5D12EXkoy",
    "first_dex": "pump-fun",
    "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:18:09Z",
+   "created_at": "2026-12-21T13:52:28Z",
    "alive_day7": null,
    "alive_day30": null,
    "liquid_today": null,
@@ -107,25 +107,12 @@
    "volume_h24_usd": null
   },
   {
-   "mint": "3GFjy3ELuiAZQ7MNn59BYtnSPv4d18XTABRhtFvVRQKX",
-   "symbol": "PAWSE",
-   "first_pool": "BYctmP3A9kmy3pvmP36Ndmn8QEKhGZNYbHF1FEpk5cEs",
-   "first_dex": "pumpswap",
-   "launchpad": "PumpSwap direct",
-   "created_at": "2026-12-21T03:18:04Z",
-   "alive_day7": null,
-   "alive_day30": null,
-   "liquid_today": null,
-   "total_reserve_usd": null,
-   "volume_h24_usd": null
-  },
-  {
-   "mint": "BE7MiwY36MhfUWQf9eGgXSguuM6YTXRwbnUAbPF6UEXR",
-   "symbol": "FRFROO",
-   "first_pool": "6YjcjMV97hKw6PVeHDPPHQxffFsA6meiW6nobyW27Bf5",
+   "mint": "33hDxMergm6G3tsuXxUmuSY4z9fDLG9Xne1vUpv1pump",
+   "symbol": "POURB",
+   "first_pool": "6UUFTdGe5nb18ScQzHFNNzgfbHbcrcgF2z3oQcFejTpF",
    "first_dex": "pump-fun",
    "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:58Z",
+   "created_at": "2026-12-21T13:52:25Z",
    "alive_day7": null,
    "alive_day30": null,
    "liquid_today": null,
@@ -133,12 +120,12 @@
    "volume_h24_usd": null
   },
   {
-   "mint": "9F9RumSVJ4JEziWeGkXpVMp5HfSofk7KvotqrvYKpump",
-   "symbol": "Trump Xmas",
-   "first_pool": "EgYk2Bbn6f8KK84UL47CdcAQt3B1LN1nzLZUd58wwYQA",
+   "mint": "FiT61Yz6T9usFMD7joefgYfBTsX77azUfWsvzYKfpump",
+   "symbol": "snowball",
+   "first_pool": "F1nBoHcYBetZonWuB2yjNgnLtn8vddnek5GpvmdMaN47",
    "first_dex": "pump-fun",
    "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:58Z",
+   "created_at": "2026-12-21T13:52:22Z",
    "alive_day7": null,
    "alive_day30": null,
    "liquid_today": null,
@@ -146,25 +133,77 @@
    "volume_h24_usd": null
   },
   {
-   "mint": "5za2Q8f1zgRYJsSyvhUCshPMysrLgW4f7mCWnbFvFeKL",
-   "symbol": "AGI",
-   "first_pool": "7pEzwwq42beNhhLoMqrufjt44xp5akpFaG1SoFqdeiKT",
-   "first_dex": "pumpswap",
-   "launchpad": "PumpSwap direct",
-   "created_at": "2026-12-21T03:17:57Z",
+   "mint": "4Qf6esqWXNXRrRMYKUTUgzKDKByGi9sc7ftGqyDDpump",
+   "symbol": "34%",
+   "first_pool": "BDGFiuk7VYFxBzk69e6w3LU1NWLUdijbAUN5zFxxU5aW",
+   "first_dex": "pump-fun",
+   "launchpad": "pump.fun",
+   "created_at": "2026-12-21T13:52:18Z",
+   "alive_day7": null,
+   "alive_day30": null,
+   "liquid_today": null,
+   "total_reserve_usd": null,
+   "volume_h24_usd": null
+  },
+  {
+   "mint": "EdSP7mnqEmJpZgY7uwv7kDxvTiz8QUx7wApp3Lhwpump",
+   "symbol": "SKYE",
+   "first_pool": "93hTJ9tpdZPyEs3UnEMjgwrWCVaT8MnGhhfxrxZMxyYn",
+   "first_dex": "pump-fun",
+   "launchpad": "pump.fun",
+   "created_at": "2026-12-21T13:52:17Z",
+   "alive_day7": null,
+   "alive_day30": null,
+   "liquid_today": null,
+   "total_reserve_usd": null,
+   "volume_h24_usd": null
+  },
+  {
+   "mint": "5JtVV71cQH3S499fuTL2tfpmPFHsJXagyHjz5KCApump",
+   "symbol": "heart",
+   "first_pool": "EpY4j1jx99AV5eWnqjnokJ7yYMUvkfccBmhJ9Ag6hWny",
+   "first_dex": "pump-fun",
+   "launchpad": "pump.fun",
+   "created_at": "2026-12-21T13:52:15Z",
+   "alive_day7": null,
+   "alive_day30": null,
+   "liquid_today": null,
+   "total_reserve_usd": null,
+   "volume_h24_usd": null
+  },
+  {
+   "mint": "C2xJPyaydcyWThrjBNuZYA4mUT7bxXsN11Uif8Nopump",
+   "symbol": "GAYDAR",
+   "first_pool": "8QwYt8sdKHVfm6tG3TMxgG8Vq5tUjJYQ5LuntvkDfg19",
+   "first_dex": "pump-fun",
+   "launchpad": "pump.fun",
+   "created_at": "2026-12-21T13:52:14Z",
+   "alive_day7": null,
+   "alive_day30": null,
+   "liquid_today": null,
+   "total_reserve_usd": null,
+   "volume_h24_usd": null
+  },
+  {
+   "mint": "XpX4ru47i8KXBCTbXdaSTaedLBoHHpbR1ua6yoPpump",
+   "symbol": "USMS",
+   "first_pool": "5upsNWHUnQhKM7YsQUeswKU1Z7v2HbrSRjYZBaQp1WeH",
+   "first_dex": "pump-fun",
+   "launchpad": "pump.fun",
+   "created_at": "2026-12-21T13:52:11Z",
    "alive_day7": null,
    "alive_day30": null,
    "liquid_today": true,
-   "total_reserve_usd": "4912.5299735868917036551271088",
-   "volume_h24_usd": "78347.4767567866"
+   "total_reserve_usd": "4143.13777589806197131394572425",
+   "volume_h24_usd": "426.3139144331"
   },
   {
-   "mint": "51pGkSmkW3vPnW3ktxocua8JZGJz2gxuCc9g2nRgpump",
-   "symbol": "RETURNACE",
-   "first_pool": "D1cQ6LVNKkVZrieNUWYUYfwFdCoNK9kb1hYviEQ1tw9D",
+   "mint": "4rWmm5Frs7MfeCNYhqFHUciRow2mjExg2HVKtpMspump",
+   "symbol": "\u667a",
+   "first_pool": "7PGTEYhPmJukQoY1dwByWo3n6QvAzVu44r1LfNVs5dKg",
    "first_dex": "pump-fun",
    "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:56Z",
+   "created_at": "2026-12-21T13:52:09Z",
    "alive_day7": null,
    "alive_day30": null,
    "liquid_today": null,
@@ -172,537 +211,498 @@
    "volume_h24_usd": null
   },
   {
-   "mint": "GaUBiEFEBG2Usw7DB95349TjHRXDFdhGj4sHNMZ7pump",
-   "symbol": "MGOAT",
-   "first_pool": "43mF5kaLZgAxDNh6Rp1jpt3sL6svtzQB2PEBJ7xpiM4e",
+   "mint": "2VyAmhvaP9pn9FMzDub7cjbyRkXfr1v22ff9eKL9pump",
+   "symbol": "GrenCAT",
+   "first_pool": "8E5KZrKP27XbZavnRiWgSkEPKg5WL9Yf6bz1eySV6JzE",
    "first_dex": "pump-fun",
    "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:55Z",
+   "created_at": "2026-12-21T13:52:06Z",
    "alive_day7": null,
    "alive_day30": null,
-   "liquid_today": null,
-   "total_reserve_usd": null,
-   "volume_h24_usd": null
+   "liquid_today": true,
+   "total_reserve_usd": "1471.49002379212533244006065052",
+   "volume_h24_usd": "48.1731592203"
   },
   {
-   "mint": "FaeJCuUsnRYW3LAHiUX9QGeqaZnzaooqGQptGWjoC6jp",
-   "symbol": "TARSIER",
-   "first_pool": "AUVCT1pXfLjnQtLB4QVNuYdpcm3URPnY1ConfsPBnAoc",
+   "mint": "2Wcy869Nig5V8HgHTXc6zL4XaWgZEu4MShNtkU6tpump",
+   "symbol": "CRITTERZ",
+   "first_pool": "EwtHc3tjtwQWFCfknzMh2a6tq1CjMdnvQma6NQD3Sdcm",
    "first_dex": "pump-fun",
    "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:55Z",
+   "created_at": "2026-12-21T13:52:05Z",
    "alive_day7": null,
    "alive_day30": null,
-   "liquid_today": null,
-   "total_reserve_usd": null,
-   "volume_h24_usd": null
+   "liquid_today": true,
+   "total_reserve_usd": "3097.99095633087994163650826108",
+   "volume_h24_usd": "8786.3041021796"
   },
   {
-   "mint": "2MJ4sx2Lk6i4pV6mJP7R7bxwXQgsbWHcDCAx1GNdBAGS",
-   "symbol": "RANT",
-   "first_pool": "CL38pEvcXAr57T2VAU9kTLS6N4A4mRXnTHEH4bS7XvoQ",
-   "first_dex": "bags-fm",
-   "launchpad": "Bags",
-   "created_at": "2026-12-21T03:17:55Z",
-   "alive_day7": null,
-   "alive_day30": null,
-   "liquid_today": null,
-   "total_reserve_usd": null,
-   "volume_h24_usd": null
-  },
-  {
-   "mint": "FoB9dm2zct8hde8XUaEyzqv9ZuDaSEv41ixGtQnQpump",
-   "symbol": "PAWSE",
-   "first_pool": "ChrC5cokZN66HMD9TcXeGJ9bemNE9PmoCakN2o7Lb7to",
+   "mint": "A96WURAMnBnJbmuLnjqJHuuiVjKfLdqMG1iaAmqgpump",
+   "symbol": "att",
+   "first_pool": "CskL4PbHVnqnqHSnw9GoWfC67TRWzU1ZdaHGk9nKS1zz",
    "first_dex": "pump-fun",
    "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:54Z",
+   "created_at": "2026-12-21T13:52:03Z",
    "alive_day7": null,
    "alive_day30": null,
-   "liquid_today": null,
-   "total_reserve_usd": null,
-   "volume_h24_usd": null
+   "liquid_today": false,
+   "total_reserve_usd": "154.637131814306686878897618324",
+   "volume_h24_usd": "1296.2436298269"
   },
   {
-   "mint": "H5FuDMAaV7xypz83PiyAgfopHJFqVUTq2HSK7P975SjH",
-   "symbol": "AICOIN",
-   "first_pool": "uGUJjBx1JTECHV2p6Q3TWbtHLBKBw3dYEdDpyr5juww",
-   "first_dex": "raydium-launchlab",
-   "launchpad": "Raydium LaunchLab",
-   "created_at": "2026-12-21T03:17:53Z",
-   "alive_day7": null,
-   "alive_day30": null,
-   "liquid_today": null,
-   "total_reserve_usd": null,
-   "volume_h24_usd": null
-  },
-  {
-   "mint": "Fsk5Qmyu23QLaZSApj9VhNqH2pfrAWD3ETJKzuV4pump",
-   "symbol": "MEME",
-   "first_pool": "7pHT8BVMBJR8u4JSWr7mc1TzfwMwoNEoVWihizYeUbL8",
+   "mint": "26Ft2m7AvRudkGNQ5VQPcbcQC3K4TjRLLJG4AEzipump",
+   "symbol": "SOLDOG",
+   "first_pool": "2NAvFkRrmsnYkkisKqpwDYe9vadSfo15coe5DT1gDPrS",
    "first_dex": "pump-fun",
    "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:53Z",
+   "created_at": "2026-12-21T13:52:00Z",
    "alive_day7": null,
    "alive_day30": null,
-   "liquid_today": null,
-   "total_reserve_usd": null,
-   "volume_h24_usd": null
+   "liquid_today": true,
+   "total_reserve_usd": "1280.899104924798667",
+   "volume_h24_usd": "90.7911056008"
   },
   {
-   "mint": "AJg4GBPxSygToBVPhX6Km1Ta8mSHoV7FmMQoNZWppump",
-   "symbol": "fg",
-   "first_pool": "C9sUbgWcBZFixyLLFgjL8nnN9orkzGvGfWAaBwQg5sQy",
+   "mint": "2efLccNNjhePpznzNSnB6XaJWwi9Pxy9FuErjxRapump",
+   "symbol": "nomnom",
+   "first_pool": "BqkivmXy4ro36VpfqXbDqLd5vveqcdc8HZpz8TQJLfd8",
    "first_dex": "pump-fun",
    "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:52Z",
+   "created_at": "2026-12-21T13:51:52Z",
    "alive_day7": null,
    "alive_day30": null,
-   "liquid_today": null,
-   "total_reserve_usd": null,
-   "volume_h24_usd": null
+   "liquid_today": true,
+   "total_reserve_usd": "1199.35157343405087412947348448",
+   "volume_h24_usd": "90.9494404203"
   },
   {
-   "mint": "8UXQZ857gonLQpkVpqTCi8WY88rCWmv3xAb8uHbSpump",
-   "symbol": "CENTLER",
-   "first_pool": "DEbJk8QHhuLV73fap13bogdUZGQWvLdSKCuBPNdiuHa6",
+   "mint": "6LVRZiGReyP158ieYd6DXawXU9yMWqvkhudzvuR4pump",
+   "symbol": "SCRVAN",
+   "first_pool": "8JgZBJyrZZJkDdwv7XDVArBjX1BmyXQm8qSxhxqfFwfh",
    "first_dex": "pump-fun",
    "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:51Z",
+   "created_at": "2026-12-21T13:51:51Z",
    "alive_day7": null,
    "alive_day30": null,
-   "liquid_today": null,
-   "total_reserve_usd": null,
-   "volume_h24_usd": null
+   "liquid_today": true,
+   "total_reserve_usd": "1140.80880119252083395414149349",
+   "volume_h24_usd": "22.81577783"
   },
   {
-   "mint": "Ff6uu9eUjK8cJYbqmQc6inroJNq2MmUJKaPGMn6zpump",
-   "symbol": "DOGE PAID",
-   "first_pool": "CuyqddRwgVTKY9zN2jKXEcwd7AauyawWd9pw4vG2tm6R",
-   "first_dex": "pump-fun",
-   "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:50Z",
-   "alive_day7": null,
-   "alive_day30": null,
-   "liquid_today": null,
-   "total_reserve_usd": null,
-   "volume_h24_usd": null
-  },
-  {
-   "mint": "5Vvehp3QRdezJgtZzTNe7rmp6pGX3DotTLzpJUjbpump",
-   "symbol": "darthataK",
-   "first_pool": "4gbyfqF9sx5ibkF3TLCqKD1urZ1ymJMeaMXXe5nCp22u",
-   "first_dex": "pump-fun",
-   "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:48Z",
-   "alive_day7": null,
-   "alive_day30": null,
-   "liquid_today": null,
-   "total_reserve_usd": null,
-   "volume_h24_usd": null
-  },
-  {
-   "mint": "2rxQk2SvVyHBhsnKwuTpeTGaY5Mgk2xQEmRmkvzDpump",
-   "symbol": "Elbell",
-   "first_pool": "52jKFYf69EEqAp4TAMZggvfjpLi16QrXGmrEDDESHpVy",
+   "mint": "JBj9VdemjkVrrifwhFQenv54XSnEf723paAz3zcMpump",
+   "symbol": "VAR",
+   "first_pool": "CoMndRFy3tdowDpVngsxwB5sFb4Lu21V2t9taCwQPewo",
    "first_dex": "pumpswap",
    "launchpad": "pump.fun (graduated)",
-   "created_at": "2026-12-21T03:17:41Z",
+   "created_at": "2026-12-21T13:51:50Z",
    "alive_day7": null,
    "alive_day30": null,
-   "liquid_today": null,
-   "total_reserve_usd": null,
-   "volume_h24_usd": null
+   "liquid_today": true,
+   "total_reserve_usd": "19345.5776924851838003210840519",
+   "volume_h24_usd": "9895.908386363"
   },
   {
-   "mint": "CkNKX8TC6oB8t3qYJkrWDP8hKnjFPe94decjkpC7pump",
-   "symbol": "GROK",
-   "first_pool": "DH5T7QDXdirMmnNpnttHLJ4bKXNNzHxHxuwcZLhJAXa7",
-   "first_dex": "pump-fun",
-   "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:37Z",
+   "mint": "DFwuok6zkhhyotzxJ4YPycKkvkx1Kb9iHU6mhcHHHBND",
+   "symbol": "JOB",
+   "first_pool": "Cy4BHv9ta1jwnH567KzZjuj5vE7okcpQJad5Kph4PF9U",
+   "first_dex": "raydium",
+   "launchpad": "Direct DEX launch",
+   "created_at": "2026-12-21T13:51:49Z",
    "alive_day7": null,
    "alive_day30": null,
-   "liquid_today": null,
-   "total_reserve_usd": null,
-   "volume_h24_usd": null
+   "liquid_today": false,
+   "total_reserve_usd": "18.4910794745965251985086044568",
+   "volume_h24_usd": "14.499901519"
   },
   {
-   "mint": "FqPS3QGv59KsaNcRMPL4cxeu9Ls3tQqA2uVNkUyRpump",
-   "symbol": "GO",
-   "first_pool": "9GtUV1o36x3dH7SwjFbWqLRQMPwdVBE4VLy5aR4iUVGA",
-   "first_dex": "pump-fun",
-   "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:32Z",
-   "alive_day7": null,
-   "alive_day30": null,
-   "liquid_today": null,
-   "total_reserve_usd": null,
-   "volume_h24_usd": null
-  },
-  {
-   "mint": "9kgLpBTDkfhhhfiWWQZZWPUSRoA9P4M9JdvuDxZQjAF4",
-   "symbol": "COMPAS",
-   "first_pool": "FMwvxyBxuxrLAZxsRFRa372eXbxXoVGtSsh6DfA7LRBd",
-   "first_dex": "pump-fun",
-   "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:29Z",
-   "alive_day7": null,
-   "alive_day30": null,
-   "liquid_today": null,
-   "total_reserve_usd": null,
-   "volume_h24_usd": null
-  },
-  {
-   "mint": "5AmLzsVMLvMThTvmj75i495m95HwA9zKXnwwPmQUpump",
-   "symbol": "SOULJA",
-   "first_pool": "7DJArAyoHTfBha4YtBg3Ved22T53cpTYJe5fc4vi1G6C",
-   "first_dex": "pump-fun",
-   "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:29Z",
-   "alive_day7": null,
-   "alive_day30": null,
-   "liquid_today": null,
-   "total_reserve_usd": null,
-   "volume_h24_usd": null
-  },
-  {
-   "mint": "FhUBMcF75BbeMnGJk72jhSyd4diGwHJPvrvJMbL6sDmA",
-   "symbol": "SLOP",
-   "first_pool": "ChhWZFAF48c2MWjiPhAidzkeArgTbSFEdpas1nCjoZNx",
+   "mint": "eee7BD8B5k2ErjN9FyVgAjwHgXhMxR3Q5rGzjHRoiso",
+   "symbol": "ISO",
+   "first_pool": "Gsk7NSwZuFKL3CNCPahmhxhcf5K37XxSzv4JJedWHYbB",
    "first_dex": "meteora-dbc",
    "launchpad": "Meteora DBC",
-   "created_at": "2026-12-21T03:17:28Z",
+   "created_at": "2026-12-21T13:51:48Z",
    "alive_day7": null,
    "alive_day30": null,
-   "liquid_today": null,
-   "total_reserve_usd": null,
-   "volume_h24_usd": null
+   "liquid_today": true,
+   "total_reserve_usd": "2423.24976100635704077360780353",
+   "volume_h24_usd": "106.2994665074"
   },
   {
-   "mint": "FfBnE53PW3CU147NTMv29CLRwaLShUFX4uniS516pump",
-   "symbol": "LZY DUR",
-   "first_pool": "DHJsbC4ySaXA96oXQVvniSLcsj4gV5NTaDWHt35ou1CY",
+   "mint": "ES3ZqH5zKFk8vMQYTCLEx4REyJjSuFj9zd8XSzHfWPRu",
+   "symbol": "Goonman",
+   "first_pool": "H5MhJVTarcwFkVHfMjtzJ42ufWFtP2TwrNVdfRgruwsH",
+   "first_dex": "meteora-dbc",
+   "launchpad": "Meteora DBC",
+   "created_at": "2026-12-21T13:51:48Z",
+   "alive_day7": null,
+   "alive_day30": null,
+   "liquid_today": true,
+   "total_reserve_usd": "35482.58152826555130711952104",
+   "volume_h24_usd": "550.3832506589"
+  },
+  {
+   "mint": "63vUNp7kXmHas776X3SiBmvHLTZByLbq76K2tzUbpump",
+   "symbol": "BMR",
+   "first_pool": "99NN5vn1LohAkpxGun3bZQLX9aKdATLkEJtDhcdgNzii",
    "first_dex": "pump-fun",
    "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:28Z",
+   "created_at": "2026-12-21T13:51:43Z",
    "alive_day7": null,
    "alive_day30": null,
-   "liquid_today": null,
-   "total_reserve_usd": null,
-   "volume_h24_usd": null
+   "liquid_today": true,
+   "total_reserve_usd": "1279.81142874004800066790508838",
+   "volume_h24_usd": "0.7192865079"
   },
   {
-   "mint": "B1WY1HgRnvDaDKTUxFRtFiPEEzQ3ck1984vjS3qVpump",
-   "symbol": "att",
-   "first_pool": "GwvGoGEzUkAPUjAcDKqw147LBeduHX3b1sPGETsDLrKN",
+   "mint": "BVs6PDAZVk1yfyffKpbZt81Lh1TvrBb8udRNkSwVpump",
+   "symbol": "pruple",
+   "first_pool": "J1SmYzjoCArDx4H3dWAHYZkQERuVHbsMx8NM1yr5Vk5d",
    "first_dex": "pump-fun",
    "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:28Z",
+   "created_at": "2026-12-21T13:51:42Z",
    "alive_day7": null,
    "alive_day30": null,
-   "liquid_today": null,
-   "total_reserve_usd": null,
-   "volume_h24_usd": null
+   "liquid_today": true,
+   "total_reserve_usd": "1168.9915535516607349271307201",
+   "volume_h24_usd": "47.213398132"
   },
   {
-   "mint": "BxrueYanHHcyJaC9C2JcQv59SMWzWspeoPNWX32Xpump",
-   "symbol": "Chatty",
-   "first_pool": "8THKdi7SVZyNKqzcVMXsaZoXzKCyBzJt3R4KHQprNik7",
+   "mint": "9sh9NRstPn8Ud77d9r9MELdNUSpwY6gJuNRj7uy7hmRE",
+   "symbol": "DEXTER",
+   "first_pool": "Bv2D1M4agySdmFXLkRH15SgzvDpeZNN7unQMHPFzRhUo",
+   "first_dex": "meteora-damm-v2",
+   "launchpad": "Direct DEX launch",
+   "created_at": "2026-12-21T13:51:42Z",
+   "alive_day7": null,
+   "alive_day30": null,
+   "liquid_today": false,
+   "total_reserve_usd": "0.0203712065523266076044864",
+   "volume_h24_usd": "29503.6369419302"
+  },
+  {
+   "mint": "GuhcdS5drxojQht7HjZEaiepZfqBTWYavHpjbXp1pump",
+   "symbol": "USMS",
+   "first_pool": "8ZUaWGs33QzweRjvCw6XQx3fQSLqDUSwZ1dLNgRAeHbf",
    "first_dex": "pump-fun",
    "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:27Z",
+   "created_at": "2026-12-21T13:51:40Z",
    "alive_day7": null,
    "alive_day30": null,
-   "liquid_today": null,
-   "total_reserve_usd": null,
-   "volume_h24_usd": null
+   "liquid_today": true,
+   "total_reserve_usd": "3861.00528893465797589226885504",
+   "volume_h24_usd": "222.6336207599"
   },
   {
-   "mint": "9vcN4kQ6ogy5dPkoGvzvm14zyDJAxmhuYsVef9Jdpump",
+   "mint": "CUwKb6DFhDVXkw2UBFpaf3HMReT8kG6eK1FRqLDP3siV",
+   "symbol": "YIKE",
+   "first_pool": "EzGLqbv5Ky6u5gPzgvwf8PSwXaDGXK4dWh2yyBfYEmEL",
+   "first_dex": "pump-fun",
+   "launchpad": "pump.fun",
+   "created_at": "2026-12-21T13:51:40Z",
+   "alive_day7": null,
+   "alive_day30": null,
+   "liquid_today": false,
+   "total_reserve_usd": "49.8824513037416348442167098896",
+   "volume_h24_usd": "492.9521691407"
+  },
+  {
+   "mint": "CueE8ZgCaJ42dGe1N6jZX7daBxK5cvJkQjAgUJLFpump",
+   "symbol": "RIDIGREEN",
+   "first_pool": "8FcDyWeEEpfcXVjK9cjWUy2GzL2pbMeFBmmp9RCXVxa4",
+   "first_dex": "pump-fun",
+   "launchpad": "pump.fun",
+   "created_at": "2026-12-21T13:51:38Z",
+   "alive_day7": null,
+   "alive_day30": null,
+   "liquid_today": true,
+   "total_reserve_usd": "3106.0742978883066285512521053",
+   "volume_h24_usd": "456.1909548471"
+  },
+  {
+   "mint": "4DPD5GoQTvko2qCRqDxJbeB4jb9GBZ1eq66fRNE9pump",
+   "symbol": "SOL",
+   "first_pool": "2CByJ2HPq6dn3DQUDgoeLFQiruh8B8RhVZJHqi9URzbt",
+   "first_dex": "pump-fun",
+   "launchpad": "pump.fun",
+   "created_at": "2026-12-21T13:51:38Z",
+   "alive_day7": null,
+   "alive_day30": null,
+   "liquid_today": true,
+   "total_reserve_usd": "2441.40634574003958673961214315",
+   "volume_h24_usd": "220.3678224277"
+  },
+  {
+   "mint": "AF7jJMcq5shb7zqY5DUj6bxqQbkfCfb3o88VJiUNpump",
+   "symbol": "solana",
+   "first_pool": "G6yL6kAgnWB9oXcVXu9ZtwJFViCzSMvTsWUMpA6y7vtn",
+   "first_dex": "pump-fun",
+   "launchpad": "pump.fun",
+   "created_at": "2026-12-21T13:51:37Z",
+   "alive_day7": null,
+   "alive_day30": null,
+   "liquid_today": true,
+   "total_reserve_usd": "1307.0294480223710443466153646",
+   "volume_h24_usd": "57.8519618814"
+  },
+  {
+   "mint": "5YbpzGdeu8sZT6BwnWMnYc8JmLtran1KnawTVKMvYtTP",
+   "symbol": "MONKEYV",
+   "first_pool": "9ewgkcxC3wY6wNpTubrUGjdzEpBEpaJTz6jmT2CFZLMc",
+   "first_dex": "pump-fun",
+   "launchpad": "pump.fun",
+   "created_at": "2026-12-21T13:51:37Z",
+   "alive_day7": null,
+   "alive_day30": null,
+   "liquid_today": false,
+   "total_reserve_usd": "918.55743189441426769964353584",
+   "volume_h24_usd": "17.9659581018"
+  },
+  {
+   "mint": "YPZeyW7kWMoYAdoeu2keFgXVTUzAS3b7YWwEQeUpump",
+   "symbol": "GEX",
+   "first_pool": "H39ct4Z1ybQVmVx1Zr2XaymV7fB1iTqAa2HkMUg6YqXT",
+   "first_dex": "pump-fun",
+   "launchpad": "pump.fun",
+   "created_at": "2026-12-21T13:51:35Z",
+   "alive_day7": null,
+   "alive_day30": null,
+   "liquid_today": true,
+   "total_reserve_usd": "4032.46790987461256103855166712",
+   "volume_h24_usd": "135.96664485"
+  },
+  {
+   "mint": "CtXYiHt5qHGoxAt1rcxe1AGH6WDk2eWthGN9wMegpump",
+   "symbol": "CATDEAD",
+   "first_pool": "GuNtMab9gBA1a1GRFEY6RYXDLqZDJnVyHZ8BaZmyTTLv",
+   "first_dex": "pump-fun",
+   "launchpad": "pump.fun",
+   "created_at": "2026-12-21T13:51:35Z",
+   "alive_day7": null,
+   "alive_day30": null,
+   "liquid_today": false,
+   "total_reserve_usd": "176.723064104634733766974377",
+   "volume_h24_usd": "47.2013939199"
+  },
+  {
+   "mint": "CxeQv2v9XsHDZaDohthaNdgyKuqNX4uz9GKDPbXHpump",
+   "symbol": "Dog Think",
+   "first_pool": "CE37ywiSYm4zqLWpiWpGSB3ryVTzZtRHMMir6Cg3PKJf",
+   "first_dex": "pump-fun",
+   "launchpad": "pump.fun",
+   "created_at": "2026-12-21T13:51:34Z",
+   "alive_day7": null,
+   "alive_day30": null,
+   "liquid_today": true,
+   "total_reserve_usd": "2052.935156524291019856074556",
+   "volume_h24_usd": "15.747233658"
+  },
+  {
+   "mint": "HEQzvwXC5vPEaJsbngMPQ1NMq6BLG3cTgoNBCoQPpump",
+   "symbol": "JAMES",
+   "first_pool": "Hzh8HWHSXrzXHQG1x9rDRK8vBMMPrgdRHGXT8s9EgWkk",
+   "first_dex": "pump-fun",
+   "launchpad": "pump.fun",
+   "created_at": "2026-12-21T13:51:32Z",
+   "alive_day7": null,
+   "alive_day30": null,
+   "liquid_today": true,
+   "total_reserve_usd": "1280.460473983293526",
+   "volume_h24_usd": "2518.8609763493"
+  },
+  {
+   "mint": "EDxxfx6akWvPv7UQ3vLc7QFbwPxtN6BszQpMrtZipump",
+   "symbol": "$GAYHORSE",
+   "first_pool": "4cxziTxggwxZT3HxWAaKovyQv7R3apRJnt72sPGjCZNc",
+   "first_dex": "pump-fun",
+   "launchpad": "pump.fun",
+   "created_at": "2026-12-21T13:51:32Z",
+   "alive_day7": null,
+   "alive_day30": null,
+   "liquid_today": false,
+   "total_reserve_usd": "390.142682727825430599363984124",
+   "volume_h24_usd": "16.9810750599"
+  },
+  {
+   "mint": "2wm5FQgz3abQUTvTpEgKfchAwYJUhcSD5iYsSyQPknpU",
+   "symbol": "TOUR",
+   "first_pool": "GVeMauL1qUc9VQDrUhRLEjHJcJBsfXEBqUGW4XpRrmPw",
+   "first_dex": "pump-fun",
+   "launchpad": "pump.fun",
+   "created_at": "2026-12-21T13:51:28Z",
+   "alive_day7": null,
+   "alive_day30": null,
+   "liquid_today": false,
+   "total_reserve_usd": "335.67867529712740475577417888",
+   "volume_h24_usd": "161.2599942247"
+  },
+  {
+   "mint": "CVTCsDQ7oWg1o3FTrVApwwJNNe26Kp2KZDiEKueRpump",
+   "symbol": "$GOON",
+   "first_pool": "D4i7fGEAYjjT3HMbJCWbwfew9gpN8acwEkN96k7waiVH",
+   "first_dex": "pump-fun",
+   "launchpad": "pump.fun",
+   "created_at": "2026-12-21T13:51:24Z",
+   "alive_day7": null,
+   "alive_day30": null,
+   "liquid_today": false,
+   "total_reserve_usd": "123.649065532793046121101306174",
+   "volume_h24_usd": "446.0143300066"
+  },
+  {
+   "mint": "2NwS5yjP4jVYXwVFQFxqLZY6R73qiyjviTUrsyRbpump",
+   "symbol": "INUX",
+   "first_pool": "8Uw2upZd7qtTATUJ9xaWn6E1hUT6rDVjt4vgyBsgd2A1",
+   "first_dex": "pump-fun",
+   "launchpad": "pump.fun",
+   "created_at": "2026-12-21T13:51:23Z",
+   "alive_day7": null,
+   "alive_day30": null,
+   "liquid_today": true,
+   "total_reserve_usd": "1056.79475026595080962977163005",
+   "volume_h24_usd": "42.508470133"
+  },
+  {
+   "mint": "zLzxjsgWLbi3VD3eDDAayPrRCod23AmvcL5jiScYw1s",
+   "symbol": "AUTON",
+   "first_pool": "7cqKMmnUse9YaHsyd72hKsx3JckSQ9aGViruhUDcPauL",
+   "first_dex": "meteora-damm-v2",
+   "launchpad": "Direct DEX launch",
+   "created_at": "2026-12-21T13:51:21Z",
+   "alive_day7": null,
+   "alive_day30": null,
+   "liquid_today": true,
+   "total_reserve_usd": "6355.998971960172943152013711",
+   "volume_h24_usd": "14592.4410715827"
+  },
+  {
+   "mint": "3qMHTKj8c1u3pd4gqZUEApwe9bnCuo3CrsuNxXWmPvvA",
+   "symbol": "SOLC",
+   "first_pool": "3Krh3c43EE8FwYMdk1JMA6YsKDsYDhA9fnbSvL1t4rPM",
+   "first_dex": "meteora-dbc",
+   "launchpad": "Meteora DBC",
+   "created_at": "2026-12-21T13:51:21Z",
+   "alive_day7": null,
+   "alive_day30": null,
+   "liquid_today": true,
+   "total_reserve_usd": "21694.7352642303533406440459675",
+   "volume_h24_usd": "1036.5819456499"
+  },
+  {
+   "mint": "3LXC5HvejsV6p36fNgjsw9xfqPdrSXuT7P8Y2h5dgb23",
+   "symbol": "CRAZYDUC",
+   "first_pool": "EwVKKfB9o6j27qGA6ioWDe7vokpLkodxy4LcWJNekMEL",
+   "first_dex": "pump-fun",
+   "launchpad": "pump.fun",
+   "created_at": "2026-12-21T13:51:15Z",
+   "alive_day7": null,
+   "alive_day30": null,
+   "liquid_today": false,
+   "total_reserve_usd": "146.806608756079931890543268537",
+   "volume_h24_usd": "175.9454786517"
+  },
+  {
+   "mint": "HUNJS9PBWZVPc5w4pq7HCL3P1voV5u2yz3XJFpQ5pump",
+   "symbol": "READ",
+   "first_pool": "me3o8JDJ3KdzTZPJ9tHRd33RCf5ubwATRHKGNGL8EYi",
+   "first_dex": "pump-fun",
+   "launchpad": "pump.fun",
+   "created_at": "2026-12-21T13:51:14Z",
+   "alive_day7": null,
+   "alive_day30": null,
+   "liquid_today": true,
+   "total_reserve_usd": "1281.446163231992912",
+   "volume_h24_usd": "2.8846875663"
+  },
+  {
+   "mint": "AgW998rMFvKL6AapGc15DTdUt7JaY2zzoW6rjpyxpump",
    "symbol": "TOAD",
-   "first_pool": "Bh2VpKeomzTKYgq9qXExkWg4TA3ctzJZusU4oNEPda77",
+   "first_pool": "FCeUuSswzgEwWUGQ6YtnnECoQTLYUZPCG89gmmHFGQwv",
    "first_dex": "pump-fun",
    "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:24Z",
+   "created_at": "2026-12-21T13:51:13Z",
    "alive_day7": null,
    "alive_day30": null,
-   "liquid_today": null,
-   "total_reserve_usd": null,
-   "volume_h24_usd": null
+   "liquid_today": true,
+   "total_reserve_usd": "1450.40489012456140548529325808",
+   "volume_h24_usd": "14.3269500431"
   },
   {
-   "mint": "7KcvsFgY1EoRTt6YnWaaiDiMYvMXdDVUWDW9kWhng4sL",
-   "symbol": "FRKYBRN",
-   "first_pool": "BPodRHu8LQ5hzj5U4V1rVJmkGYZEU8AEoEpAyoaD8hRZ",
+   "mint": "CwXFmKyuRRwinGyzRYHFxk1H6F3p8shKK3beJ74hKyKx",
+   "symbol": "Bail",
+   "first_pool": "4tWwXrxamcFjEnHzd36K5tUGBad8ZayNoWroKb3JAabv",
    "first_dex": "pump-fun",
    "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:23Z",
+   "created_at": "2026-12-21T13:51:10Z",
    "alive_day7": null,
    "alive_day30": null,
-   "liquid_today": null,
-   "total_reserve_usd": null,
-   "volume_h24_usd": null
+   "liquid_today": false,
+   "total_reserve_usd": "248.82715501072161318084325245",
+   "volume_h24_usd": "57.4573180039"
   },
   {
-   "mint": "Eys7FRkQHxMcuoerqzg8X15kPXjojxNPGhh9FasFpump",
-   "symbol": "SOW",
-   "first_pool": "7wE8VsnxhU1GnP7DFSc1qyKs9SGCoFktkQGLHko7mW9C",
-   "first_dex": "pump-fun",
-   "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:22Z",
-   "alive_day7": null,
-   "alive_day30": null,
-   "liquid_today": null,
-   "total_reserve_usd": null,
-   "volume_h24_usd": null
-  },
-  {
-   "mint": "7D8Zk1tYi5VaniL6mkZJjNDiCkameqE1ewxAyU7pump",
-   "symbol": "CHOSENONE",
-   "first_pool": "6QX7Cig6S61e7Q98CRinrd5MeHoBqh2SSnsLsBA2PwSB",
-   "first_dex": "pump-fun",
-   "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:21Z",
-   "alive_day7": null,
-   "alive_day30": null,
-   "liquid_today": null,
-   "total_reserve_usd": null,
-   "volume_h24_usd": null
-  },
-  {
-   "mint": "5Dbz3hVgP5Z3ws4WBeFXZE4gUjsceqH6MStT8Zc55f8D",
-   "symbol": "$DEG",
-   "first_pool": "Bmb2EXDBnNJLvr3S1hwfK8cTY6Nkx69au6PjKU1ruJQF",
-   "first_dex": "pump-fun",
-   "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:18Z",
-   "alive_day7": null,
-   "alive_day30": null,
-   "liquid_today": null,
-   "total_reserve_usd": null,
-   "volume_h24_usd": null
-  },
-  {
-   "mint": "2BPX1ZiaTPULxCBsNcoLBseyjZGgTWrpVgc9nFZypump",
-   "symbol": "ALL",
-   "first_pool": "H4nCBkvq6AbRXorDpAGvZuBjv6jWAEyhNf5CQJMWYUoi",
-   "first_dex": "pump-fun",
-   "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:17Z",
-   "alive_day7": null,
-   "alive_day30": null,
-   "liquid_today": null,
-   "total_reserve_usd": null,
-   "volume_h24_usd": null
-  },
-  {
-   "mint": "AAUywjkiGHzjhGAVCQTbMNzovJhMJMnzxdEXViWQpump",
-   "symbol": "$AURA",
-   "first_pool": "3Tru9R8C5oq3j5KpsYY566ontW5qHf1UPCxk2Kyu2sQ2",
-   "first_dex": "pump-fun",
-   "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:14Z",
-   "alive_day7": null,
-   "alive_day30": null,
-   "liquid_today": null,
-   "total_reserve_usd": null,
-   "volume_h24_usd": null
-  },
-  {
-   "mint": "3Gn52N3BUV2mw4pdvgAwTAVWGM7WuoQyknFkg633pump",
-   "symbol": "President",
-   "first_pool": "GHnPXj1y6hdiTkz4bQvNc1Kj7Snbywt9175ovScTYtBw",
-   "first_dex": "pump-fun",
-   "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:14Z",
-   "alive_day7": null,
-   "alive_day30": null,
-   "liquid_today": null,
-   "total_reserve_usd": null,
-   "volume_h24_usd": null
-  },
-  {
-   "mint": "4Vw13u2qTabt8ahSfHtWD2qfVuE7dm3LtRhEedxzz9Ln",
-   "symbol": "CKER",
-   "first_pool": "BPpozrKLnewN12NGiFcjZ5cPDKQ2xLsBHbmsivJETEGf",
+   "mint": "38C4J3vmg6psVp7nRV42SzRsf7zFaztstzMnQSoivkGA",
+   "symbol": "ROBODATA",
+   "first_pool": "9Q1UW3q33wBtNrfFRssXkZDVivkZJogDgr5iWFTbEhnZ",
    "first_dex": "meteora-dbc",
    "launchpad": "Meteora DBC",
-   "created_at": "2026-12-21T03:17:13Z",
+   "created_at": "2026-12-21T13:51:08Z",
    "alive_day7": null,
    "alive_day30": null,
    "liquid_today": true,
-   "total_reserve_usd": "1874.08685265844167806723633924",
-   "volume_h24_usd": "131.4621619239"
+   "total_reserve_usd": "21684.608195131730150713548355",
+   "volume_h24_usd": "726.5346011828"
   },
   {
-   "mint": "9YzBmNKToyAKMpuMdYcDZnwNVWbXFCdYRdaXBBRNgAYt",
-   "symbol": "FENUSJ",
-   "first_pool": "2daUHaKEuXLFMXATW3xEXPjqfBywAVEwXVHjVYpu1YQk",
+   "mint": "8XRi63fkioBRUNJ2BPSunmZStYo5crcQtFEGdHHapump",
+   "symbol": "snowball",
+   "first_pool": "8D1ZFfLgFD54aMzYK8JPWy2ypecPbhiZjSoyrPzMsvNn",
    "first_dex": "pump-fun",
    "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:12Z",
-   "alive_day7": null,
-   "alive_day30": null,
-   "liquid_today": false,
-   "total_reserve_usd": "256.80625423441368311392554096",
-   "volume_h24_usd": "50.1707860948"
-  },
-  {
-   "mint": "5o1FL9o7vcx9ZkjLCeQTbmGosawqhjR7beTzwvUUpump",
-   "symbol": "ostr",
-   "first_pool": "GMW8ySrf3xWHQQzeHBqHa6cqxErfAqjrFxgYvdJA2PR7",
-   "first_dex": "pump-fun",
-   "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:08Z",
-   "alive_day7": null,
-   "alive_day30": null,
-   "liquid_today": false,
-   "total_reserve_usd": "245.83019187089744187620898112",
-   "volume_h24_usd": "1448.9881982807"
-  },
-  {
-   "mint": "6cHQh3TGvcW8GwE7WTM3XyBD8eWXCvYPS8tHGTNgETCH",
-   "symbol": "STRETCHY",
-   "first_pool": "GofYjgSeVeS4Mo5T4iFnzEp434eBZCSykQ1LUkPENyCV",
-   "first_dex": "pump-fun",
-   "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:07Z",
+   "created_at": "2026-12-21T13:51:07Z",
    "alive_day7": null,
    "alive_day30": null,
    "liquid_today": true,
-   "total_reserve_usd": "2553.08214286447868937206888648",
-   "volume_h24_usd": "879.5661520679"
+   "total_reserve_usd": "1281.246296923191676",
+   "volume_h24_usd": "3.4153084488"
   },
   {
-   "mint": "BcxzwWRNqBe6nRt25668AMCXVUffqmKcyXRH84cApump",
-   "symbol": "DOF",
-   "first_pool": "CJ4HF2X1U1etLDiQrnwTDRZbLnRpQRdetsiE23TL8atC",
+   "mint": "9NQUNyB3HPjbBLj9rimVLR6o14KxcsjURhQUtA1mpump",
+   "symbol": "100001",
+   "first_pool": "8UN9AjvsfYEY8C9zsPoKxDUnCaQAm8EmbNHvR4C4xNe6",
    "first_dex": "pump-fun",
    "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:05Z",
-   "alive_day7": null,
-   "alive_day30": null,
-   "liquid_today": true,
-   "total_reserve_usd": "298598.2543314990843829992633",
-   "volume_h24_usd": "298057.54075765"
-  },
-  {
-   "mint": "7ZwZorKw5hBxpf3eSeV78iEviGbD5M4FeJETFw86pump",
-   "symbol": "ULTRA",
-   "first_pool": "ABwWea1ny9FjLsyesd9wqb2dats9SakZSWeLpmZzmYiL",
-   "first_dex": "pump-fun",
-   "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:04Z",
+   "created_at": "2026-12-21T13:51:02Z",
    "alive_day7": null,
    "alive_day30": null,
    "liquid_today": false,
-   "total_reserve_usd": "341.413904165595860708696112709",
-   "volume_h24_usd": "296.135319756"
+   "total_reserve_usd": "9.2020966473436010261924181612",
+   "volume_h24_usd": "682.8061572874"
   },
   {
-   "mint": "FqZvaAiCs9wDyuAw8zEM4ugZzoMSqm4YBh6qPikepump",
-   "symbol": "MEME",
-   "first_pool": "2vi358guBMLZR2LXWBYQumAZo9RozKAk4iHgN6ji4gin",
+   "mint": "EQRZqF4wfTgoWPw7i3PpGqpP7YQR2cWbcPMNrUrHpump",
+   "symbol": "RIDIGREEN",
+   "first_pool": "2HDrM5oXjpWe97HP5MEUbhytqe7UwWmaFMTswyAbkmyj",
    "first_dex": "pump-fun",
    "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:03Z",
+   "created_at": "2026-12-21T13:51:01Z",
    "alive_day7": null,
    "alive_day30": null,
    "liquid_today": true,
-   "total_reserve_usd": "1321.0772799161100138858487539",
-   "volume_h24_usd": "15.9097741109"
+   "total_reserve_usd": "2781.10238380256755634883093093",
+   "volume_h24_usd": "255.7179858973"
   },
   {
-   "mint": "Asa6F9ZMsDQwf4n2ACQ2UVYDFeEhzoVPR5zPzqafpump",
-   "symbol": "beer",
-   "first_pool": "9KBA9R39RL8yEhMSCKf5hHBiRM9VNTtgaQMNZqtkk6rZ",
+   "mint": "4zDvPVKQZAhxQxKKWJR5rmp54w6MDBescg8qQdNLjshu",
+   "symbol": "ORBUMIAN",
+   "first_pool": "8DtGZnF4dtEEzaQvcDAqH3C5tQhA2Di1MRzZiTScd1Zs",
    "first_dex": "pump-fun",
    "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:02Z",
-   "alive_day7": null,
-   "alive_day30": null,
-   "liquid_today": false,
-   "total_reserve_usd": "294.062508155550972267982903406",
-   "volume_h24_usd": "56.4354503071"
-  },
-  {
-   "mint": "33SfkhsttTtQqY2zEBkcuPw1JioUXn8NqDJiodM4pump",
-   "symbol": "leg",
-   "first_pool": "6Vk8zgiSd5rX8H94aEWiqsKV5RYvjMkLvEySbjw33yhT",
-   "first_dex": "pump-fun",
-   "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:01Z",
-   "alive_day7": null,
-   "alive_day30": null,
-   "liquid_today": false,
-   "total_reserve_usd": "178.382197959295372621912637421",
-   "volume_h24_usd": "187.3966819866"
-  },
-  {
-   "mint": "CtB1y3exWEhkH2qBoWz8xLLNnh716viBPyNgDbiiK3dZ",
-   "symbol": "XRAY",
-   "first_pool": "5AtTa6CqQyVQRpkfTcjrQj6ZmP9s3inkRuwZ13FUAq97",
-   "first_dex": "meteora-dbc",
-   "launchpad": "Meteora DBC",
-   "created_at": "2026-12-21T03:17:00Z",
+   "created_at": "2026-12-21T13:50:56Z",
    "alive_day7": null,
    "alive_day30": null,
    "liquid_today": true,
-   "total_reserve_usd": "21599.271052806743049366524629",
-   "volume_h24_usd": "771.2673652161"
-  },
-  {
-   "mint": "5weXPYHpLXzJ6QMt6nM9NrN2Z86DVufKtpZvV91Spump",
-   "symbol": "CHOSENONE",
-   "first_pool": "83aCxnKz5eSvihdaMAVX9Es5kQuojndaGBs7gQvWXPWL",
-   "first_dex": "pump-fun",
-   "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:17:00Z",
-   "alive_day7": null,
-   "alive_day30": null,
-   "liquid_today": false,
-   "total_reserve_usd": "24.005247909498679180569041622",
-   "volume_h24_usd": "178.5485311145"
-  },
-  {
-   "mint": "3jdM2RJeAZ7NzqNN584mxnBAcB5VxuPnK9tEuhZwpump",
-   "symbol": "freemoney",
-   "first_pool": "Cxcuk8U3pFSSzr2fazEtEYWrHgUoyd9pqbatKQPZhiEg",
-   "first_dex": "pump-fun",
-   "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:16:59Z",
-   "alive_day7": null,
-   "alive_day30": null,
-   "liquid_today": true,
-   "total_reserve_usd": "1741.75332214436288900059269",
-   "volume_h24_usd": "64.481960005"
-  },
-  {
-   "mint": "5GGXJH2FQs8rirjtqK3GvSA3Syv835zsae9E8MCvpump",
-   "symbol": "QDC",
-   "first_pool": "8APgAFzA7fq9M8VgvEizRw6dry9UnFeRKkbQLZrPYUWh",
-   "first_dex": "pump-fun",
-   "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:16:56Z",
-   "alive_day7": null,
-   "alive_day30": null,
-   "liquid_today": true,
-   "total_reserve_usd": "2363.92931655120083275593557473",
-   "volume_h24_usd": "90.1517857774"
-  },
-  {
-   "mint": "DVeCGwSF4DPqz67Dn1gcUeoRtrjvQvwUefYRfv34pump",
-   "symbol": "WASTED",
-   "first_pool": "76bF3TtbmAgai5NdhNjwQELcfGh5UfdfmqcnEfXrxhhy",
-   "first_dex": "pump-fun",
-   "launchpad": "pump.fun",
-   "created_at": "2026-12-21T03:16:52Z",
-   "alive_day7": null,
-   "alive_day30": null,
-   "liquid_today": false,
-   "total_reserve_usd": "371.421452887620326074117476384",
-   "volume_h24_usd": "516.5275770685"
+   "total_reserve_usd": "1645.26143227293877912343693466",
+   "volume_h24_usd": "210.4600812311"
   }
  ],
  "summary": {
@@ -715,7 +715,7 @@
      0.0775,
      0.0889
     ],
-    "pending": 3770
+    "pending": 3955
    },
    "day30": {
     "n": 2371,
@@ -725,7 +725,7 @@
      0.117,
      0.144
     ],
-    "pending": 10446
+    "pending": 10631
    }
   },
   "by_launchpad": {
@@ -760,7 +760,7 @@
       0.19,
       0.267
      ],
-     "pending": 179
+     "pending": 193
     },
     "day30": {
      "n": 217,
@@ -770,7 +770,7 @@
       0.2769,
       0.4016
      ],
-     "pending": 413
+     "pending": 427
     }
    },
    "LetsBonk": {
@@ -804,7 +804,7 @@
       0.0708,
       0.1334
      ],
-     "pending": 95
+     "pending": 102
     },
     "day30": {
      "n": 150,
@@ -814,7 +814,7 @@
       0.0564,
       0.1506
      ],
-     "pending": 293
+     "pending": 300
     }
    },
    "Moonit": {
@@ -892,7 +892,7 @@
       0.0132,
       0.0502
      ],
-     "pending": 153
+     "pending": 157
     },
     "day30": {
      "n": 14,
@@ -902,7 +902,7 @@
       0.1634,
       0.6124
      ],
-     "pending": 448
+     "pending": 452
     }
    },
    "Raydium LaunchLab": {
@@ -914,7 +914,7 @@
       0.1933,
       0.3376
      ],
-     "pending": 47
+     "pending": 49
     },
     "day30": {
      "n": 84,
@@ -924,7 +924,7 @@
       0.066,
       0.2055
      ],
-     "pending": 102
+     "pending": 104
     }
    },
    "StonkFun": {
@@ -958,7 +958,7 @@
       0.0619,
       0.0733
      ],
-     "pending": 3234
+     "pending": 3391
     },
     "day30": {
      "n": 1666,
@@ -968,7 +968,7 @@
       0.0862,
       0.115
      ],
-     "pending": 9019
+     "pending": 9176
     }
    },
    "pump.fun (graduated)": {
@@ -980,7 +980,7 @@
       0.2111,
       0.341
      ],
-     "pending": 40
+     "pending": 41
     },
     "day30": {
      "n": 136,
@@ -990,7 +990,7 @@
       0.1528,
       0.2895
      ],
-     "pending": 81
+     "pending": 82
     }
    },
    "pump.fun (all launches)": {
@@ -1002,7 +1002,7 @@
       0.0665,
       0.0781
      ],
-     "pending": 3274
+     "pending": 3432
     },
     "day30": {
      "n": 1802,
@@ -1012,41 +1012,41 @@
       0.0947,
       0.1234
      ],
-     "pending": 9100
+     "pending": 9258
     }
    }
   }
  },
  "liquidity_crosscheck": {
-  "n": 12721,
-  "alive": 990,
-  "rate": 0.0778,
+  "n": 12930,
+  "alive": 918,
+  "rate": 0.071,
   "ci95": [
-   0.0733,
-   0.0826
+   0.0667,
+   0.0756
   ],
-  "pending": 96
+  "pending": 72
  },
- "refreshed_at": "2026-12-21T03:23:38.781088+00:00",
+ "refreshed_at": "2026-12-21T13:55:58.613770+00:00",
  "refresh_source": "coingecko",
- "tokens_note": "Example rows only (50 most recent). Full tracked universe (12817 tokens) lives in data/token_registry.jsonl; summary statistics are computed over the full registry.",
+ "tokens_note": "Example rows only (50 most recent). Full tracked universe (13002 tokens) lives in data/token_registry.jsonl; summary statistics are computed over the full registry.",
  "liquidity_crosscheck_day7_universe": {
   "n": 8992,
-  "alive": 424,
-  "rate": 0.0472,
+  "alive": 421,
+  "rate": 0.0468,
   "ci95": [
-   0.043,
-   0.0517
+   0.0426,
+   0.0514
   ],
   "pending": 55
  },
  "registry": {
-  "size": 12817,
+  "size": 13002,
   "backfill": 3528,
-  "snapshot": 9289,
+  "snapshot": 9474,
   "universe_source": "registry",
   "snapshot_tokens_added_this_run": 0,
-  "alive_computed_this_run": 178,
-  "alive_calls_this_run": 356
+  "alive_computed_this_run": 0,
+  "alive_calls_this_run": 0
  }
 }
